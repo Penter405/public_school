@@ -5,7 +5,8 @@
 張文銓
 </pre>
 
-## 照片(沒有看到照片的話請看另一個附件)
+## 照片
+### (沒有看到照片的話請看另一個附件 或是去看 https://github.com/Penter405/public_school/blob/main/who_is_Penter.md)
 ![alt text](20260522_153652.jpg)
 ### 照片介紹
 <pre>
